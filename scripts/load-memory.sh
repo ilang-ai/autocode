@@ -1,7 +1,7 @@
 #!/bin/bash
-# AutoCode v5.0: I-Lang v5.0 + memory
+# AutoCode v5.0: iLang v5.0 + memory
 
-# I-Lang v5.0 Protocol (one line, not 31 verbs)
+# iLang v5.0 Protocol (one line, not 31 verbs)
 echo "## [AutoCode] iLang v5.0 Active"
 echo "88 verbs. 13 Greek aliases. Spec: ilang.ai"
 echo ""
