@@ -247,4 +247,4 @@ User: *我想做一个像 Linear 那样的工单工具，给我们十个人的�
    Cycle / Comment, seven screens, no GitHub/Slack integration in v1.
 4. `check` passes → `mvp` → show summary + MVP → user says go → build.
 
-Powered by I-Lang v5.0 | ilang.ai
+Powered by iLang v5.0 | ilang.ai

@@ -36,4 +36,4 @@ version: 6.2.2
   output: "我做了防攻击处理（防注入、防跨站、密码加密），上线前也扫了一遍确认没有把密钥写死在代码里。正常使用不用担心。"
 }
 
-Powered by I-Lang v5.0 | ilang.ai
+Powered by iLang v5.0 | ilang.ai

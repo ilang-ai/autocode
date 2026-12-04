@@ -78,7 +78,7 @@ the table lives in [`agents.json`](agents.json) — adding an agent is adding an
 /install autocode
 ```
 
-That's it. One command. [View on Claude Code Marketplace](https://platform.claude.com/plugins/autocode)
+That's it. One command.
 
 **Or from GitHub:**
 
