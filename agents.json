@@ -38,6 +38,15 @@
       "notes": "Alternative: gemini extensions install https://github.com/ilang-ai/autocode."
     },
     {
+      "id": "antigravity",
+      "display_name": "Google Antigravity",
+      "marker": "{home}/.gemini/antigravity",
+      "skills_dir": "{home}/.gemini/config/skills",
+      "persona_file": "{home}/.gemini/config/rules/autocode.md",
+      "verified": true,
+      "notes": "Antigravity loads user skills from ~/.gemini/config/skills and global rules from ~/.gemini/config/rules/*.md."
+    },
+    {
       "id": "opencode",
       "display_name": "OpenCode",
       "marker": "{xdg_config}/opencode",

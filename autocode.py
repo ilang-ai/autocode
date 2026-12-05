@@ -39,7 +39,7 @@ import shutil
 import stat
 import sys
 
-VERSION = "6.2.2"
+VERSION = "6.2.3"
 HERE = os.path.dirname(os.path.abspath(__file__))
 AGENTS_FILE = os.path.join(HERE, "agents.json")
 SKILLS_SRC = os.path.join(HERE, "skills")

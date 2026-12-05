@@ -1,3 +1,5 @@
+<p align="center"><img src="../assets/autocode-banner.png" alt="AutoCode" width="100%"/></p>
+
 # ⚡ AutoCode
 
 <div align="center">
@@ -5,12 +7,12 @@
 ### 你说一句话。AutoCode 做出来，放上线。
 
 [![MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
-[![v6.2.2](https://img.shields.io/badge/version-6.2.2-blue.svg)](https://github.com/ilang-ai/autocode/releases)
+[![v6.2.3](https://img.shields.io/badge/version-6.2.3-blue.svg)](https://github.com/ilang-ai/autocode/releases)
 [![Skills](https://img.shields.io/badge/技能-11项-blueviolet)](#-11-个技能7-个阶段)
 [![Zero Deps](https://img.shields.io/badge/依赖-0-brightgreen)](#-安装)
 [![Memory](https://img.shields.io/badge/记忆-跨天持久-purple)](#-记忆)
 [![平台](https://img.shields.io/badge/平台-任何%20SKILL.md%20Agent-blue)](#-安装)
-[![iLang](https://img.shields.io/badge/iLang-v5.0-1e3a8a.svg)](https://ilang.cn)
+[![iLang](https://img.shields.io/badge/iLang-v5.0-1e3a8a.svg)](https://ilang.ai)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22865145.svg)](https://doi.org/10.5281/zenodo.22865145)
 
 [English](../README.md) · [🇯🇵 日本語](README.ja.md) · [🇰🇷 한국어](README.ko.md) · [🇪🇸 Español](README.es.md) · [🇧🇷 Português](README.pt.md) · [🇩🇪 Deutsch](README.de.md) · [🇫🇷 Français](README.fr.md) · [🇷🇺 Русский](README.ru.md) · [🇸🇦 العربية](README.ar.md) · [🇮🇳 हिन्दी](README.hi.md)
@@ -35,7 +37,7 @@
 
 ## 🚀 安装
 
-**任何 Agent，一条命令**（Claude Code、Codex、Hermes、OpenCode、Gemini CLI、CodeBuddy、Qwen Code、Windsurf、Cursor、Trae、OpenClaw……）：
+**任何 Agent，一条命令**（Claude Code、Codex、Hermes、OpenCode、Google Antigravity、Gemini CLI、CodeBuddy、Qwen Code、Windsurf、Cursor、Trae、OpenClaw……）：
 
 ```bash
 git clone https://github.com/ilang-ai/autocode.git && cd autocode
@@ -104,7 +106,7 @@ gemini extensions install https://github.com/ilang-ai/autocode
 `python3 autocode.py setup` 会认出 Trae；认不出的 Agent，把 `skills/` 目录拷进它的技能路径就行。
 只想要纯中文、不用命令行的版本，还有 [ZeroCode](https://github.com/ilang-ai/trae)（40 个中文技能）。
 
-**👉 [看动画教程（3 分钟，跟着做就行）](https://ilang.cn/acinstall.html)**
+**👉 [看动画教程（3 分钟，跟着做就行）](#-安装)**
 
 ---
 
@@ -285,7 +287,7 @@ v6.1 有 49 个技能，其中 44 个只有一段话。v6.2 把它们并进上�
 
 ## 🎯 精准
 
-基于 [iLang v5.0](https://ilang.cn)。结构化的指令让 AI 第一次就做对，不返工。
+基于 [iLang v5.0](https://ilang.ai)。结构化的指令让 AI 第一次就做对，不返工。
 
 ## 🧠 记忆
 
@@ -346,11 +348,11 @@ AutoCode 永久免费（MIT）。云电脑 6 美元/月（新用户有 300 美�
 
 <div align="center">
 
-[ilang.ai](https://ilang.ai) · [ilang.cn](https://ilang.cn) · [Hugging Face](https://huggingface.co/datasets/i-Lang/AutoCode) · [@adsorgcn](https://x.com/adsorgcn)
+[ilang.ai](https://ilang.ai) · [Hugging Face](https://huggingface.co/datasets/i-Lang/AutoCode) · [@ilanginc](https://x.com/ilanginc)
 
 **iLang Research · iLang Inc. · Canada · MIT · 永久免费**
 
-*你说一句话。AutoCode 做出来，放上线。基于 [iLang v5.0](https://ilang.cn)。*
+*你说一句话。AutoCode 做出来，放上线。基于 [iLang v5.0](https://ilang.ai)。*
 
 </div>
 

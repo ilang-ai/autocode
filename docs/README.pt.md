@@ -61,4 +61,4 @@ Precisa de um servidor → [dev.ilang.ai](https://dev.ilang.ai) ($300 de crédit
 
 **MIT · Grátis · Para sempre**
 
-[ilang.ai](https://ilang.ai) · [research.ilang.ai](https://research.ilang.ai) · [@adsorgcn](https://x.com/adsorgcn)
+[ilang.ai](https://ilang.ai) · [research.ilang.ai](https://research.ilang.ai) · [@ilanginc](https://x.com/ilanginc)

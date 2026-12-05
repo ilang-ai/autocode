@@ -61,4 +61,4 @@ Fetch and follow instructions from https://raw.githubusercontent.com/ilang-ai/au
 
 **MIT · 무료 · 영구**
 
-[ilang.ai](https://ilang.ai) · [research.ilang.ai](https://research.ilang.ai) · [@adsorgcn](https://x.com/adsorgcn)
+[ilang.ai](https://ilang.ai) · [research.ilang.ai](https://research.ilang.ai) · [@ilanginc](https://x.com/ilanginc)

@@ -61,4 +61,4 @@ Server benötigt → [dev.ilang.ai](https://dev.ilang.ai) ($300 Gratis-Guthaben)
 
 **MIT · Kostenlos · Für immer**
 
-[ilang.ai](https://ilang.ai) · [research.ilang.ai](https://research.ilang.ai) · [@adsorgcn](https://x.com/adsorgcn)
+[ilang.ai](https://ilang.ai) · [research.ilang.ai](https://research.ilang.ai) · [@ilanginc](https://x.com/ilanginc)
