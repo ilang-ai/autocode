@@ -350,7 +350,7 @@ AutoCode 永久免费（MIT）。云电脑 6 美元/月（新用户有 300 美�
 
 [ilang.ai](https://ilang.ai) · [Hugging Face](https://huggingface.co/datasets/i-Lang/AutoCode) · [@ilanginc](https://x.com/ilanginc)
 
-**iLang Research · iLang Inc. · Canada · MIT · 永久免费**
+**iLang Inc. · Canada · MIT · 永久免费**
 
 *你说一句话。AutoCode 做出来，放上线。基于 [iLang v5.0](https://ilang.ai)。*
 

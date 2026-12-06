@@ -18,10 +18,8 @@ abstract: >-
   installer scenario before a release.
 type: software
 authors:
-  - given-names: "Long Quan"
-    family-names: "Zhu"
-    orcid: "https://orcid.org/0009-0004-4540-8082"
-    affiliation: "iLang Inc."
+  - name: "iLang Inc."
+    website: "https://ilang.ai"
 repository-code: "https://github.com/ilang-ai/autocode"
 url: "https://github.com/ilang-ai/autocode"
 license: MIT

@@ -387,7 +387,7 @@ AutoCode: free forever (MIT). Cloud computer: $6/month (or free with $300 Vultr 
 
 [ilang.ai](https://ilang.ai) · [Hugging Face](https://huggingface.co/datasets/i-Lang/AutoCode) · [@ilanginc](https://x.com/ilanginc)
 
-**iLang Research · iLang Inc. · Canada · MIT · Free Forever**
+**iLang Inc. · Canada · MIT · Free Forever**
 
 *You say it. AutoCode ships it. Powered by [iLang v5.0](https://ilang.ai).*
 
