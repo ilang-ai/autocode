@@ -1,5 +1,6 @@
 {
   "name": "autocode",
+  "displayName": "AutoCode by iLang Inc.",
   "version": "6.2.3",
   "description": "You say it, AutoCode ships it. Eleven skills across seven stages: study a product you like from its public pages, get a sourced blueprint and an MVP cut, build, verify as a table of expected versus actual, apply security basics, and put it at a live URL. iLang v5.0 judgment: AI decides the small stuff, checks with you on the costly stuff. Markdown only: no hooks, no scripts.",
   "author": {
