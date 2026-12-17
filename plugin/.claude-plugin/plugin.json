@@ -18,5 +18,6 @@
     "github-pages",
     "beginner-friendly",
     "ilang"
-  ]
+  ],
+  "icon": ".claude-plugin/icon.png"
 }
