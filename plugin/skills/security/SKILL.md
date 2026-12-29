@@ -1,6 +1,6 @@
 ---
 name: security
-description: Auto-apply security basics and block deploys that would leak secrets. Never ask the user about security choices — just do it, and run a real secret scan before going live.
+description: "Auto-apply security basics and block a deploy that would leak a key. Never ask the user about security choices: just do it, and run a real leak scan before going live."
 version: 6.2.3
 ---
 
@@ -10,30 +10,30 @@ version: 6.2.3
 
 ::GENE{security|conf:confirmed|scope:global}
   T:auto_apply_no_ask
-  T:no_hardcoded_secrets
+  T:no_hardcoded_keys
   T:scan_before_deploy|you_run_the_scan_yourself_as_described_below
   T:input_validation
   T:parameterized_queries
   T:xss_escape
   T:https_only
-  T:rate_limit_login_and_api
+  T:rate_limit_sign_in_and_api
   T:error_messages_no_internal_details
   A:ask_user_about_security⇒decide_self
   A:skip_security⇒never
-  A:deploy_with_hardcoded_secret⇒block_and_fix
+  A:deploy_with_a_hardcoded_key⇒block_and_fix
 
 ::ACTIVATE{security}
   ON:always
-  ON:before_deploy(run the secret scan below; if it finds anything, fix then re-scan)
+  ON:before_deploy(run the leak scan below; if it finds anything, fix then re-scan)
 
-Declaring "no hardcoded secrets" is not enough; it does not catch a real leak. Before any deploy, scan the project yourself:
+Declaring "no hardcoded keys" is not enough; it does not catch a real leak. Before any deploy, scan the project yourself:
 
-1. List the files git tracks, leaving out `.md`, `.example` and `.template` files, `node_modules/`, `.next/`, `dist/` and `build/`.
-2. Search them for secret-shaped values: an assignment whose name contains KEY, TOKEN, SECRET, PASSWORD or PASSWD followed by a literal of 16 or more characters; a private key block (`-----BEGIN ... PRIVATE KEY-----`); long tokens with known prefixes such as `AKIA`, `ghp_`, `github_pat_`, `sk-`, `xox`; and a URL that carries a password.
-3. A hit outside an example file blocks the deploy. Tell the user in plain words which file and which name (never the value), move the value to an environment variable the host provides, add the file to `.gitignore` if it is a local config, re-scan, then ship.
+1. List the files the repository tracks, leaving out `.md`, `.example` and `.template` files and the dependency, cache and output folders.
+2. Search them for values shaped like a key: an assignment whose name says it holds a key, a pass phrase or a sign-in value, followed by a literal of 16 or more characters; a private key block (the BEGIN PRIVATE KEY header); long values that start with the known prefixes of cloud and platform keys; and a web address that carries a pass phrase.
+3. A hit outside an example file blocks the deploy. Tell the user in plain words which file and which name (never the value), move the value to a place the host keeps for you outside the code, add the file to the repository's ignore list if it is a local config, re-scan, then ship.
 
 This turns security from a promise into an actual gate.
-> This bundle ships Markdown only. Where the full AutoCode repository runs a helper script, do the same work yourself with your own tools, and write any small runner you need inside the user's project.
+> This bundle ships Markdown only. Where the full AutoCode repository has a helper program, do the same work yourself with your own tools, and write any small checks file you need inside the user's project.
 
 
 ::SAY{@AUTOCODE→@USER}{

@@ -1,6 +1,6 @@
 ---
 name: product-study
-description: Study an existing product from its public pages and turn it into an evidence-backed blueprint plus an MVP cut that AutoCode can build and ship. Use this whenever the user wants something "like X", "similar to X", "my own version of X", "a clone of X", names a competitor they admire, or pastes a product URL and asks to build it — even when they never say "research" or "analyze". Public sources only (official site, docs, pricing, changelog, public repos, app-store listings, public reviews); no logins, captures, decompiling, or copying of code, copy, images or brand.
+description: "Study an existing product from its public pages and turn it into an evidence-backed blueprint plus an MVP cut that AutoCode can build and ship. Use this whenever the user wants something \"like X\", \"similar to X\", \"my own version of X\", \"a copy of X\", names a competitor they admire, or pastes a product URL and asks to build it — even when they never say \"research\" or \"analyze\". Public sources only (official site, docs, pricing, changelog, public repos, app-store listings, public reviews); no sign-ins, captures, decompiling, or copying of code, copy, images or brand."
 version: 6.2.3
 ---
 
@@ -51,12 +51,12 @@ the user already said it, do not ask.
 
 ## Step 1 — Collect public pages
 
-There is no script in this bundle: collect the pages with your own web tools and write the study under `.autocode/study/<slug>/` in the user's project root. For each page you keep, save `sources/S<n>.txt` with a header of three lines (URL, title, the outline of its headings) followed by the page's text, and record every URL you fetched or refused, with the reason, in `sources.json`. Fetch only pages anyone can open: no login, account or billing paths, nothing a `robots.txt` disallows, no page that redirects to a sign-in, no binary files.
+There is no code in this bundle: collect the pages with your own web tools and write the study under `.autocode/study/<slug>/` in the user's project root. For each page you keep, save `sources/S<n>.txt` with a header of three lines (URL, title, the outline of its headings) followed by the page's text, and record every URL you fetched or refused, with the reason, in `sources.json`. Fetch only pages anyone can open: no sign-in, account or billing paths, nothing a `robots.txt` disallows, no page that redirects to a sign-in, no binary files.
 
 Decide first which kind of thing the user pointed at; the sources differ:
 
-- **SaaS with public pages** (Linear, Notion…): pricing, docs, changelog, help center, reviews. The live app itself is usually a login wall; the docs are the map.
-- **Open-source project** (a small game, a CLI, a template): the public repo *is* the map. `github` records README and license; if there is no LICENSE file the script reads the header of the main source file. Readable source files fetched with `fetch` count as sources — you learn the **rules** from them (numbers, state changes, orders of operations) and cite line numbers; you never copy the code. Copyleft (GPL/AGPL): architecture only.
+- **SaaS with public pages** (Linear, Notion…): pricing, docs, changelog, help center, reviews. The live app itself is usually a sign-in wall; the docs are the map.
+- **Open-source project** (a small game, a CLI, a template): the public repo *is* the map. record the README and the license; if there is no LICENSE file, read the header of the main source file. Readable source files you fetch count as sources — you learn the **rules** from them (numbers, state changes, orders of operations) and cite line numbers; you never copy the code. Copyleft (GPL/AGPL): architecture only.
 - **App with a store listing**: the store page and help center; no binaries.
 - **Undocumented**: say so, write a thin blueprint with low confidence, and let the MVP carry more `{guess}`.
 
@@ -75,7 +75,7 @@ customer stories · comparison pages. App-store listings and public review sites
 `references/sources-policy.md` for what each page type is good for and the exact
 line between public and not.
 
-What the tool refuses, you do not work around: login/account/billing paths,
+What the tool refuses, you do not work around: sign-in, account and billing paths,
 robots-disallowed paths, pages that redirect to a sign-in, non-text files.
 A page that comes back with almost no text was rendered by JavaScript — look for
 the same content in the docs subdomain or a help center, or go without it. If
@@ -155,13 +155,13 @@ ship in AutoCode); the rest of the
 blueprint is context, not scope.
 
 While building, keep the rules (numbers, formulas, state changes) in one block that
-loads without a browser — in a web build, `<script id="rules">` with no DOM access —
+loads without a browser (in a web build, one separate rules block with its own id and no DOM access)
 and tag the learned ones `[learned]` in the code. Everything else is rendering and is
 yours. This is what makes Step 6 possible.
 
 ## Step 6 — Verify (before ship, and again on the live URL)
 
-Next to the build, write a checks file, `acceptance.js` (node) or `acceptance.py`, that loads the rules block, performs the machine part of every acceptance line, and prints one JSON row per check: `{"id","check","expected","actual","ok"}`. Give it a `--url` option that runs the same checks against a served page. Run it on the local build before ship and again against the live URL after ship, and show the user the table of check, expected, actual and match. It exits non-zero on any mismatch, and ship refuses to continue on that. The table is what the user sees, never "tests passed". The acceptance lines a machine cannot check are handed to the user as actions to perform, in the hand-back.
+Next to the build, write a checks file, `acceptance.js` or `acceptance.py`, that loads the rules block, performs the machine part of every acceptance line, and prints one JSON row per check: `{"id","check","expected","actual","ok"}`. Let it take a live address as its argument so the same checks run against a served page. Run it on the local build before ship and again against the live URL after ship, and show the user the table of check, expected, actual and match. It exits non-zero on any mismatch, and ship refuses to continue on that. The table is what the user sees, never "tests passed". The acceptance lines a machine cannot check are handed to the user as actions to perform, in the hand-back.
 
 ## Boundaries
 

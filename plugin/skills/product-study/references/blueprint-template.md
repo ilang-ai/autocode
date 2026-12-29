@@ -2,7 +2,7 @@
 
 <!--
 Write the body in the user's language. Keep the numbered headings exactly as
-they are (the number is what `blueprint.py check` keys on; the words after it
+they are (the number is what the check step keys on; the words after it
 may be translated). Delete every HTML comment and every TODO before `check`.
 
 Claim lines: in sections 1-8 every bullet and every table row is a claim and

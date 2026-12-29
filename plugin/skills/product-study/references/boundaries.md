@@ -12,7 +12,7 @@ Decompiling, unpacking, de-obfuscating, reading minified bundles or source maps
 to recover logic, intercepting traffic, probing APIs, instrumenting the app.
 
 Why: it is the part of "learn from a product" that carries legal exposure (terms
-of service, anti-circumvention, trade secrets) and it produces implementation
+of service, anti-circumvention, protected know-how) and it produces implementation
 details, not structure. A product built from someone's recovered internals is
 not the user's own.
 
@@ -20,7 +20,7 @@ Say: *"I work from the public pages; here's what they tell us about how it's bui
 
 ## 2. No account areas
 
-Logging in — with the user's credentials or any other — to walk the original's
+Signing in, with the user's own account or any other, to walk the original's
 interface, export data, or read private docs.
 
 Why: account areas are governed by terms the user accepted personally; pages

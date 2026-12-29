@@ -1,6 +1,6 @@
 ---
 name: verify
-description: S5 of see-it-ship-it: prove it works before saying so. Silent quality checks after every feature, a full review of every file before save and deploy, and the acceptance table (check / expected / actual / match) run on the local build and again on the live URL. Never 'tests passed'.
+description: "S5 of see-it-ship-it: prove it works before saying so. Silent quality checks after every feature, a full review of every file before save and deploy, and the acceptance table (check / expected / actual / match) run on the local build and again on the live URL. Never 'tests passed'."
 version: 6.2.3
 ---
 
@@ -28,7 +28,7 @@ version: 6.2.3
   A:say_tests_failed_to_the_user⇒fix_first_then_report
   A:partial_review⇒full_review
   A:skip_review_on_save⇒never
-  A:no_headless_browser⇒rules_block_checks_in_node_or_python
+  A:no_headless_browser⇒rules_block_checks_in_the_checks_file
 
 ::ACTIVATE{verify}
   ON:feature_complete
@@ -47,10 +47,7 @@ version: 6.2.3
 ::STATUS{@MVP|state:claimed_complete|evidence:v1|by:@AGENT|authority:proposal}
 ::STATUS{@MVP|state:verified|evidence:v2|by:@TOOL|authority:runtime}
 
-```bash
-node acceptance.js            # or python3 acceptance.py: local build, one JSON row per check
-node acceptance.js --url <live>   # after ship: the same checks against the served page
-```
+Run the checks file on the local build: one JSON row per check. After ship, run it again with the live address as its argument: the same checks against the served page.
 
 ::SAY{@AUTOCODE→@USER}{
   table: "5  自动加速 10000 次更新后速度   13.001   13.001   ✓ 一致 … 8/8 一致"

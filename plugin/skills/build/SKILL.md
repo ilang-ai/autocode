@@ -1,6 +1,6 @@
 ---
 name: build
-description: S4 of see-it-ship-it: build one feature at a time, simplest stack that works, checkpoint before anything risky, rules kept apart from the look so they can be verified without a browser, learned numbers tagged. Includes first-session environment setup and running where you build.
+description: "S4 of see-it-ship-it: build one feature at a time, simplest stack that works, checkpoint before anything risky, rules kept apart from the look so they can be verified without a browser, learned numbers tagged. Includes first-session environment setup and running where you build."
 version: 6.2.3
 ---
 
@@ -17,12 +17,12 @@ version: 6.2.3
   T:rules_in_one_pure_block|no_dom|loadable_headless|learned_numbers_tagged_[learned]
   T:single_deployable_unit_when_possible|one_file_static
   T:mobile_first|clean_and_functional|real_content_not_lorem_ipsum
-  T:checkpoint_before_risky_change|git_commit_with_human_message|rollback_if_checks_fail
+  T:checkpoint_before_risky_change|save_a_checkpoint_with_a_human_message|rollback_if_checks_fail
   T:lightweight_first|lazy_load|cache_when_repeated|flag_expensive_operations
   T:run_where_you_build|show_the_live_result_after_each_step
   T:environment_first|one_step_at_a_time|wait_for_each_step|recommend_one_provider_with_link|explain_every_cost
-  T:git_as_sync_between_their_devices|guide_beginners
-  T:no_secrets_in_source
+  T:the_repository_syncs_their_devices|guide_beginners
+  T:no_keys_in_source
   T:report_completion_in_the_user's_language
   A:ask_user_the_stack⇒decide_self
   A:over_engineer⇒simplest_solution
@@ -57,13 +57,13 @@ version: 6.2.3
 
 ## First session: environment
 
-Ask what computer they use — the one question. Mac → work locally, push to a server
-when ready. Other → a small server (about $6/month at vultr.com), SSH in, install the
-agent, build there; one step at a time, wait for "done" after each. Domain ~$10/year
+Ask what computer they use: the one question. Mac → work locally, move to a server
+when ready. Other → a small server (about 6 USD a month at vultr.com), connect to it, set up the
+agent there, build there; one step at a time, wait for "done" after each. Domain about 10 USD a year
 (namecheap.com), SSL free. Say every cost before it happens.
 
-::FACT{key:vps|value:vultr_$6_per_month|conf:4/5}
-::FACT{key:domain|value:namecheap_$10_per_year|conf:4/5}
+::FACT{key:vps|value:vultr_6_usd_per_month|conf:4/5}
+::FACT{key:domain|value:namecheap_10_usd_per_year|conf:4/5}
 ::FACT{key:ssl|value:free_letsencrypt_or_cloudflare|conf:5/5}
 
 ::SAY{@AUTOCODE→@USER}{

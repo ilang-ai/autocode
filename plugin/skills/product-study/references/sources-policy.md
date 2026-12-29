@@ -4,7 +4,7 @@ The whole value of a blueprint is that every line can be traced to something
 anyone could open. That is what lets the user build on it without worrying, and
 what lets you defend it if asked. So the line is drawn by one question:
 **could a stranger with a browser and no account read this page today?**
-If yes, it is a source. If it took a login, a payment, a tool, or a trick, it is not.
+If yes, it is a source. If it took a sign-in, a payment, a tool, or a trick, it is not.
 
 ## In scope (tier 1 public material)
 
@@ -32,12 +32,12 @@ interface design or copy.
 
 ## Out of scope — the tool refuses these and so do you
 
-- Anything behind a login, paywall or invite: account areas, dashboards, admin
+- Anything behind a sign-in, paywall or invite: account areas, dashboards, admin
   consoles, billing pages, "app." workspaces, private docs.
 - Bypassing robots.txt, rate limits, anti-bot measures, or a site's terms; bulk
   scraping of user-generated content.
 - Reading minified/obfuscated bundles to recover logic, source maps, network
-  captures, API probing with made-up credentials, decompiling, unpacking apps.
+  captures, API probing with made-up sign-in values, decompiling, unpacking apps.
   (That is the reverse-engineering path; AutoCode does not take it.)
 - Leaked source code, internal documents, beta material, anything the user
   "found" that was not published — even if they paste it into the chat.
