@@ -56,7 +56,7 @@ There is no code in this bundle: collect the pages with your own web tools and w
 Decide first which kind of thing the user pointed at; the sources differ:
 
 - **SaaS with public pages** (Linear, Notion…): pricing, docs, changelog, help center, reviews. The live app itself is usually a sign-in wall; the docs are the map.
-- **Open-source project** (a small game, a CLI, a template): the public repo *is* the map. record the README and the license; if there is no LICENSE file, read the header of the main source file. Readable source files you fetch count as sources — you learn the **rules** from them (numbers, state changes, orders of operations) and cite line numbers; you never copy the code. Copyleft (GPL/AGPL): architecture only.
+- **Open-source project** (a small game, a CLI, a template): the public repo *is* the map. Record the README and the license; if there is no LICENSE file, read the header of the main source file. Readable source files you fetch count as sources — you learn the **rules** from them (numbers, state changes, orders of operations) and cite line numbers; you never copy the code. Copyleft (GPL/AGPL): architecture only.
 - **App with a store listing**: the store page and help center; no binaries.
 - **Undocumented**: say so, write a thin blueprint with low confidence, and let the MVP carry more `{guess}`.
 
